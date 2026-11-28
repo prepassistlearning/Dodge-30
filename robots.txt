@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://azyro.pages.dev/sitemap.xml
